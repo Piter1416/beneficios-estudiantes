@@ -4,6 +4,8 @@ Guía para estudiantes universitarios (pensada desde la UPC, Perú): qué puedes
 
 > **Aviso:** información recopilada en diciembre de 2026, en parte de sitios de terceros y en parte sin verificar. Las condiciones cambian. Confirma cada beneficio en su página oficial. Esta guía no es oficial de la UPC ni de las empresas mencionadas.
 
+> **Certificaciones por especialidad:** revisa [CERTIFICACIONES.md](CERTIFICACIONES.md).
+
 ## Contenido
 
 - [Por dónde empezar](#por-dónde-empezar)
