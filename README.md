@@ -4,7 +4,14 @@ Guía para estudiantes universitarios (pensada desde la UPC, Perú): qué puedes
 
 > **Aviso:** información recopilada en diciembre de 2026, en parte de sitios de terceros y en parte sin verificar. Las condiciones cambian. Confirma cada beneficio en su página oficial. Esta guía no es oficial de la UPC ni de las empresas mencionadas.
 
-> **Certificaciones por especialidad:** revisa [CERTIFICACIONES.md](CERTIFICACIONES.md).
+## 📚 Guías
+
+| Guía | Qué encuentras |
+|---|---|
+| Esta página | Beneficios y herramientas para estudiantes |
+| [RUTAS.md](RUTAS.md) | Rutas gratuitas por especialidad |
+| [CERTIFICACIONES.md](CERTIFICACIONES.md) | Certificaciones por área y nivel |
+| [CARRERA.md](CARRERA.md) | Portafolio, prácticas, inglés, comunidades y becas |
 
 ## Contenido
 

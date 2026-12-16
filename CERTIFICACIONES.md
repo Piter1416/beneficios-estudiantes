@@ -6,6 +6,8 @@ Guía para estudiantes de Ingeniería de Software y carreras afines.
 
 **Nivel:** 🟢 inicial · 🟡 intermedio · 🔴 avanzado
 
+**¿Quieres prepararte gratis?** Sigue las [rutas gratuitas](RUTAS.md). Para prácticas y portafolio, mira [CARRERA.md](CARRERA.md).
+
 ## Contenido
 
 [Gratis](#-gratis-o-con-vale-empieza-aquí) · [Cloud](#️-cloud-engineer) · [Data](#-data-engineer-y-analista) · [IA](#-inteligencia-artificial-y-machine-learning) · [DevOps](#️-devops-y-sre) · [Ciberseguridad](#-ciberseguridad) · [Redes y soporte](#-redes-sistemas-y-soporte) · [Desarrollo](#-desarrollo-de-software) · [QA y gestión](#-qa-y-gestión-de-proyectos) · [Rutas](#️-rutas-sugeridas)
