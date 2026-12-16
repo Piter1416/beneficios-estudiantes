@@ -1,139 +1,147 @@
-# 📜 Certificaciones de tecnología por especialidad
+# 📜 Certificaciones de tecnología
 
-Guía para estudiantes de Ingeniería de Software y carreras afines.
+Guía para elegir una certificación sin gastar de más.
 
-> **Aviso (diciembre de 2026):** reúne las certificaciones más conocidas, no absolutamente todas. Los precios son de referencia en dólares, no se verificaron uno por uno y pueden cambiar según el país. Confirma examen, precio y vigencia en la página oficial antes de estudiar o pagar.
+> **Actualizado en diciembre de 2026.** No incluye todas las que existen. Los precios son del examen, en dólares, sin impuestos ni cursos, y pueden cambiar según el país. Confirma siempre en la página oficial.
 
+**Precio:** ✔️ consultado en la web del emisor · ≈ referencial, sin confirmar en su web
 **Nivel:** 🟢 inicial · 🟡 intermedio · 🔴 avanzado
 
-**¿Quieres prepararte gratis?** Sigue las [rutas gratuitas](RUTAS.md). Para prácticas y portafolio, mira [CARRERA.md](CARRERA.md).
+**¿Quieres prepararte gratis?** Sigue las [rutas gratuitas](RUTAS.md). Para practicar, mira los [proyectos](PROYECTOS.md).
 
 ## Contenido
 
-[Gratis](#-gratis-o-con-vale-empieza-aquí) · [Cloud](#️-cloud-engineer) · [Data](#-data-engineer-y-analista) · [IA](#-inteligencia-artificial-y-machine-learning) · [DevOps](#️-devops-y-sre) · [Ciberseguridad](#-ciberseguridad) · [Redes y soporte](#-redes-sistemas-y-soporte) · [Desarrollo](#-desarrollo-de-software) · [QA y gestión](#-qa-y-gestión-de-proyectos) · [Rutas](#️-rutas-sugeridas)
+[Antes de pagar](#-antes-de-pagar) · [Gratis](#-gratis-o-con-vale) · [Cloud](#️-cloud) · [Data](#-data) · [IA](#-inteligencia-artificial) · [DevOps](#️-devops) · [Ciberseguridad](#-ciberseguridad) · [Redes](#-redes-y-sistemas) · [Desarrollo](#-desarrollo) · [QA y gestión](#-qa-y-gestión) · [Rutas](#️-rutas-sugeridas)
 
-## 🆓 Gratis o con vale (empieza aquí)
+## 💡 Antes de pagar
 
-| Certificación o constancia | Tema | Dónde |
+1. **¿La piden?** Revisa 10 ofertas de prácticas del puesto que quieres y anota cuáles se repiten.
+2. **¿Tienes la base?** Haz un examen de práctica oficial antes de inscribirte.
+3. **¿Hay descuento?** Busca precio estudiantil, vales y precio de tu país.
+4. **¿Vence?** Muchas se renuevan cada pocos años.
+5. **Evita los "dumps"** (preguntas filtradas). Pueden anular tu certificación.
+
+Una certificación ayuda, pero no reemplaza tener proyectos.
+
+## 🆓 Gratis o con vale
+
+| Certificación o constancia | Tema |
+|---|---|
+| [freeCodeCamp](https://www.freecodecamp.org) | Web, Python, bases de datos |
+| [Kaggle Learn](https://www.kaggle.com/learn) | Python, SQL, machine learning |
+| [HackerRank Skills](https://www.hackerrank.com/skills-verification) | SQL, Python, Java |
+| [Cisco Networking Academy](https://www.netacad.com) | Redes y ciberseguridad |
+| [Oracle University](https://education.oracle.com) | Nube e IA, nivel Foundations |
+| [IBM SkillsBuild](https://skillsbuild.org) | Varios |
+| [Fortinet Training](https://training.fortinet.com) | Seguridad de redes |
+| [GitHub Education](https://github.com/education/students) | Vales para certificaciones de GitHub, cuando hay |
+
+Las constancias de cursos no pesan lo mismo que un examen supervisado.
+
+## ☁️ Cloud
+
+| Certificación | Nivel | Precio |
 |---|---|---|
-| Certificaciones de freeCodeCamp | Web, Python, bases de datos | https://www.freecodecamp.org |
-| Kaggle Learn | Python, SQL, machine learning | https://www.kaggle.com/learn |
-| HackerRank Skills | SQL, Python, Java | https://www.hackerrank.com/skills-verification |
-| Cisco Networking Academy (insignias) | Redes y ciberseguridad | https://www.netacad.com |
-| Oracle Foundations | Nube e IA | https://education.oracle.com |
-| Google Cloud Skills Boost (insignias, parte gratis) | Nube e IA | https://www.skills.google |
-| IBM SkillsBuild | Varios | https://skillsbuild.org |
-| Fortinet Training | Seguridad de redes | https://training.fortinet.com |
-| Postman Student Expert | APIs | https://academy.postman.com |
-| GitHub Foundations o Copilot (con vale, si hay) | Git y GitHub | https://github.com/education/students |
+| [Azure Fundamentals (AZ-900)](https://learn.microsoft.com/credentials/certifications/azure-fundamentals/) | 🟢 | US$99 ✔️ |
+| [AWS Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) | 🟢 | US$100 ✔️ |
+| [Google Cloud Digital Leader](https://cloud.google.com/learn/certification/cloud-digital-leader) | 🟢 | US$99 ≈ |
+| [Azure Administrator (AZ-104)](https://learn.microsoft.com/credentials/certifications/azure-administrator/) | 🟡 | US$165 ≈ |
+| Azure AI Cloud Developer (AI-200, reemplazó a AZ-204) | 🟡 | US$165 ≈ |
+| [AWS Solutions Architect Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/) | 🟡 | US$150 ✔️ |
+| [AWS Developer Associate](https://aws.amazon.com/certification/certified-developer-associate/) | 🟡 | US$150 ✔️ |
+| [AWS CloudOps Engineer Associate](https://aws.amazon.com/certification/) | 🟡 | US$150 ✔️ |
+| [Google Associate Cloud Engineer](https://cloud.google.com/learn/certification/cloud-engineer) | 🟡 | US$125 ✔️ |
+| [Azure Solutions Architect (AZ-305)](https://learn.microsoft.com/credentials/certifications/azure-solutions-architect/) | 🔴 | US$165 ≈ |
+| [AWS Solutions Architect Professional](https://aws.amazon.com/certification/certified-solutions-architect-professional/) | 🔴 | US$300 ✔️ |
+| [Google Professional Cloud Architect](https://cloud.google.com/learn/certification/cloud-architect) | 🔴 | US$200 ≈ |
 
-Las insignias y constancias de cursos no pesan lo mismo que un examen supervisado.
+AWS ofrece 50 % de descuento en tu siguiente examen después de aprobar uno.
 
-## ☁️ Cloud Engineer
+## 📊 Data
 
-| Proveedor | Certificación | Nivel | Precio aprox. |
-|---|---|---|---|
-| Microsoft | Azure Fundamentals (AZ-900) | 🟢 | US$99 |
-| Microsoft | Azure Administrator (AZ-104) | 🟡 | US$165 |
-| Microsoft | Azure AI Cloud Developer (AI-200, reemplaza a AZ-204) | 🟡 | US$165 |
-| Microsoft | Azure Solutions Architect (AZ-305) | 🔴 | US$165 |
-| AWS | Cloud Practitioner | 🟢 | US$100 |
-| AWS | Solutions Architect Associate | 🟡 | US$150 |
-| AWS | Developer Associate | 🟡 | US$150 |
-| AWS | CloudOps Engineer Associate | 🟡 | US$150 |
-| AWS | Solutions Architect Professional | 🔴 | US$300 |
-| Google Cloud | Cloud Digital Leader | 🟢 | US$99 |
-| Google Cloud | Associate Cloud Engineer | 🟡 | US$125 |
-| Google Cloud | Professional Cloud Architect | 🔴 | US$200 |
+| Certificación | Nivel | Precio |
+|---|---|---|
+| [Azure Data Fundamentals (DP-900)](https://learn.microsoft.com/credentials/certifications/azure-data-fundamentals/) | 🟢 | US$99 ≈ |
+| [Google Associate Data Practitioner](https://cloud.google.com/learn/certification/data-practitioner) | 🟢 | US$125 ≈ |
+| [Power BI Data Analyst (PL-300)](https://learn.microsoft.com/credentials/certifications/data-analyst-associate/) | 🟡 | US$165 ≈ |
+| [Fabric Analytics Engineer (DP-600)](https://learn.microsoft.com/credentials/certifications/fabric-analytics-engineer-associate/) | 🟡 | US$165 ≈ |
+| [Fabric Data Engineer (DP-700)](https://learn.microsoft.com/credentials/certifications/fabric-data-engineer-associate/) | 🟡 | US$165 ≈ |
+| [AWS Data Engineer Associate](https://aws.amazon.com/certification/certified-data-engineer-associate/) | 🟡 | US$150 ✔️ |
+| [Databricks Data Engineer Associate](https://www.databricks.com/learn/certification) | 🟡 | US$200 ≈ |
+| [SnowPro Core (COF-C03)](https://learn.snowflake.com) | 🟡 | US$175 ≈ |
+| [Google Professional Data Engineer](https://cloud.google.com/learn/certification/data-engineer) | 🔴 | US$200 ≈ |
 
-Oficiales: [Microsoft](https://learn.microsoft.com/credentials) · [AWS](https://aws.amazon.com/certification) · [Google Cloud](https://cloud.google.com/learn/certification)
+## 🤖 Inteligencia artificial
 
-## 📊 Data Engineer y analista
+| Certificación | Nivel | Precio |
+|---|---|---|
+| Azure AI Fundamentals (AI-901) | 🟢 | US$99 ≈ |
+| [AWS AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) | 🟢 | US$100 ✔️ |
+| Azure AI Apps and Agents Developer (AI-103) | 🟡 | US$165 ≈ |
+| [AWS Machine Learning Engineer Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) | 🟡 | US$150 ✔️ |
+| [AWS Generative AI Developer Professional](https://aws.amazon.com/certification/) | 🔴 | US$300 ✔️ |
+| [Google Professional ML Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) | 🔴 | US$200 ≈ |
 
-| Proveedor | Certificación | Nivel | Precio aprox. |
-|---|---|---|---|
-| Microsoft | Azure Data Fundamentals (DP-900) | 🟢 | US$99 |
-| Microsoft | Power BI Data Analyst (PL-300) | 🟡 | US$165 |
-| Microsoft | Fabric Analytics Engineer (DP-600) | 🟡 | US$165 |
-| Microsoft | Fabric Data Engineer (DP-700) | 🟡 | US$165 |
-| Microsoft | Azure Database Administrator (DP-300) | 🟡 | US$165 |
-| AWS | Data Engineer Associate | 🟡 | US$150 |
-| Google Cloud | Associate Data Practitioner | 🟢 | US$125 |
-| Google Cloud | Professional Data Engineer | 🔴 | US$200 |
-| Databricks | Data Engineer Associate / Professional | 🟡 🔴 | US$200 |
-| Snowflake | SnowPro Core (COF-C03) | 🟡 | US$175 |
+## ♾️ DevOps
 
-## 🤖 Inteligencia artificial y machine learning
+| Certificación | Nivel | Precio |
+|---|---|---|
+| [KCNA](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/) | 🟢 | US$250 ✔️ |
+| [Terraform Associate (004)](https://developer.hashicorp.com/certifications/infrastructure-automation) | 🟡 | US$70.50 ≈ |
+| [GitHub Actions](https://learn.microsoft.com/credentials/certifications/github-actions/) | 🟡 | US$99 ≈ |
+| [CKAD](https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/) | 🟡 | US$445 ✔️ |
+| [CKA](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) | 🟡 | US$445 ✔️ |
+| [Azure DevOps Engineer Expert (AZ-400)](https://learn.microsoft.com/credentials/certifications/devops-engineer/) | 🔴 | US$165 ≈ |
+| [AWS DevOps Engineer Professional](https://aws.amazon.com/certification/certified-devops-engineer-professional/) | 🔴 | US$300 ✔️ |
 
-| Proveedor | Certificación | Nivel | Precio aprox. |
-|---|---|---|---|
-| Microsoft | Azure AI Fundamentals (AI-901) | 🟢 | US$99 |
-| Microsoft | Azure AI Apps and Agents Developer (AI-103) | 🟡 | US$165 |
-| Microsoft | Operaciones de machine learning (AI-300) | 🟡 | US$165 |
-| AWS | AI Practitioner | 🟢 | US$100 |
-| AWS | Machine Learning Engineer Associate | 🟡 | US$150 |
-| AWS | Generative AI Developer Professional | 🔴 | US$300 |
-| Google Cloud | Professional Machine Learning Engineer | 🔴 | US$200 |
-
-## ⚙️ DevOps y SRE
-
-| Proveedor | Certificación | Nivel | Precio aprox. |
-|---|---|---|---|
-| HashiCorp | Terraform Associate | 🟡 | US$70 |
-| Linux Foundation / CNCF | KCNA (Kubernetes inicial) | 🟢 | US$250 |
-| Linux Foundation / CNCF | CKAD (Kubernetes para desarrolladores) | 🟡 | US$445 |
-| Linux Foundation / CNCF | CKA (administrador de Kubernetes) | 🟡 | US$445 |
-| Microsoft | DevOps Engineer Expert (AZ-400) | 🔴 | US$165 |
-| AWS | DevOps Engineer Professional | 🔴 | US$300 |
-| Google Cloud | Professional Cloud DevOps Engineer | 🔴 | US$200 |
-| GitHub | GitHub Actions | 🟡 | US$99 |
+Linux Foundation publica descuentos fuertes en algunas fechas.
 
 ## 🔐 Ciberseguridad
 
-| Proveedor | Certificación | Nivel | Precio aprox. |
-|---|---|---|---|
-| Microsoft | Security Fundamentals (SC-900) | 🟢 | US$99 |
-| ISC2 | Certified in Cybersecurity (CC) | 🟢 | US$199 |
-| CompTIA | Security+ | 🟢 | US$425 |
-| Microsoft | Security Operations Analyst (SC-200) | 🟡 | US$165 |
-| Microsoft | Identity and Access Administrator (SC-300) | 🟡 | US$165 |
-| Microsoft | SC-500 (reemplaza a AZ-500) | 🟡 | US$165 |
-| AWS | Security Specialty | 🔴 | US$300 |
-| INE | eJPT (pentesting inicial) | 🟢 | US$250 |
-| OffSec | OSCP | 🔴 | más de US$1,500 |
-| ISC2 | CISSP (pide años de experiencia) | 🔴 | US$750 |
+| Certificación | Nivel | Precio |
+|---|---|---|
+| [ISC2 Certified in Cybersecurity](https://www.isc2.org/certifications/cc) | 🟢 | US$199 ✔️ |
+| [Security Fundamentals (SC-900)](https://learn.microsoft.com/credentials/certifications/security-compliance-and-identity-fundamentals/) | 🟢 | US$99 ≈ |
+| [CompTIA Security+](https://www.comptia.org/certifications/security) | 🟢 | US$439 ≈ |
+| [eJPT](https://ine.com) | 🟢 | US$250 ≈ |
+| [Security Operations Analyst (SC-200)](https://learn.microsoft.com/credentials/certifications/security-operations-analyst/) | 🟡 | US$165 ≈ |
+| [Identity and Access Administrator (SC-300)](https://learn.microsoft.com/credentials/certifications/identity-and-access-administrator/) | 🟡 | US$165 ≈ |
+| SC-500 (reemplazó a AZ-500) | 🟡 | US$165 ≈ |
+| [AWS Security Specialty](https://aws.amazon.com/certification/certified-security-specialty/) | 🔴 | US$300 ✔️ |
+| [OSCP](https://www.offsec.com) | 🔴 | más de US$1,500 ≈ |
+| [CISSP](https://www.isc2.org/certifications/cissp) (pide experiencia) | 🔴 | US$750 ≈ |
 
-Practica solo en laboratorios o sistemas donde tengas permiso.
+⚠️ Practica solo en laboratorios o sistemas donde tengas permiso.
 
-## 🌐 Redes, sistemas y soporte
+## 🌐 Redes y sistemas
 
-| Proveedor | Certificación | Nivel | Precio aprox. |
-|---|---|---|---|
-| CompTIA | A+ (son dos exámenes) | 🟢 | US$530 en total |
-| CompTIA | Network+ | 🟢 | US$390 |
-| Cisco | CCNA (200-301, cambia de versión en febrero de 2027) | 🟡 | US$300 |
-| Linux Professional Institute | Linux Essentials | 🟢 | US$120 |
-| Linux Foundation | LFCS (administrador de Linux) | 🟡 | US$445 |
-| Red Hat | RHCSA | 🟡 | US$500 |
+| Certificación | Nivel | Precio |
+|---|---|---|
+| [CompTIA A+](https://www.comptia.org/certifications/a) (dos exámenes) | 🟢 | más de US$500 ≈ |
+| [CompTIA Network+](https://www.comptia.org/certifications/network) | 🟢 | cerca de US$390 ≈ |
+| [Linux Essentials](https://www.lpi.org) | 🟢 | US$120 ≈ |
+| [CCNA 200-301](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html) (nueva versión en febrero de 2027) | 🟡 | US$300 ✔️ |
+| [LFCS](https://training.linuxfoundation.org/certification/linux-foundation-certified-sysadmin-lfcs/) | 🟡 | US$445 ≈ |
+| [RHCSA](https://www.redhat.com/en/services/certification/rhcsa) | 🟡 | US$500 ≈ |
 
-## 💻 Desarrollo de software
+## 💻 Desarrollo
 
-| Proveedor | Certificación | Nivel | Precio aprox. |
-|---|---|---|---|
-| Python Institute | PCEP / PCAP | 🟢 🟡 | US$69 / US$295 |
-| Oracle | Java SE Developer Professional | 🟡 | US$245 |
-| MongoDB | Associate Developer | 🟡 | US$150 (revisa el beneficio estudiantil) |
-| OpenJS / Linux Foundation | Node.js Application Developer | 🟡 | US$445 |
-| Meta (en Coursera) | Front-End o Back-End Developer | 🟢 | suscripción mensual |
+| Certificación | Nivel | Precio |
+|---|---|---|
+| [PCEP y PCAP (Python)](https://pythoninstitute.org) | 🟢 🟡 | US$69 y US$295 ≈ |
+| [Meta Front-End o Back-End](https://www.coursera.org/meta) | 🟢 | suscripción mensual |
+| [Java SE Developer Professional](https://education.oracle.com) | 🟡 | US$245 ≈ |
+| [MongoDB Associate Developer](https://learn.mongodb.com) | 🟡 | US$150 ≈ |
+| [Node.js Application Developer](https://training.linuxfoundation.org/certification/jsnad/) | 🟡 | US$445 ≈ |
 
-## ✅ QA y gestión de proyectos
+## ✅ QA y gestión
 
-| Proveedor | Certificación | Nivel | Precio aprox. |
-|---|---|---|---|
-| ISTQB | Foundation Level (pruebas de software) | 🟢 | US$150–250 |
-| Scrum.org | Professional Scrum Master I | 🟢 | US$200 |
-| Scrum Alliance | Certified ScrumMaster | 🟢 | incluye curso pagado |
-| PMI | CAPM | 🟢 | US$225–300 |
+| Certificación | Nivel | Precio |
+|---|---|---|
+| [ISTQB Foundation Level](https://www.istqb.org) | 🟢 | US$150 a 250 ≈ |
+| [Professional Scrum Master I](https://www.scrum.org/assessments/professional-scrum-master-i-certification) | 🟢 | US$200 ✔️ |
+| [Certified ScrumMaster](https://www.scrumalliance.org) | 🟢 | incluye curso pagado |
+| [CAPM](https://www.pmi.org/certifications/certified-associate-capm) | 🟢 | US$225 a 300 ≈ |
 
 ## 🗺️ Rutas sugeridas
 
@@ -147,9 +155,14 @@ Practica solo en laboratorios o sistemas donde tengas permiso.
 | Backend | Git → SQL → APIs → una certificación de nube |
 | QA | Fundamentos → ISTQB → automatización |
 
-## Consejos
+## 📅 Cómo prepararte en 8 semanas
 
-- Elige **una sola ruta**. Vale más una certificación con proyectos que muchas sin práctica.
-- Antes de pagar, busca vales, descuentos estudiantiles y precios por país.
-- Algunas certificaciones vencen y hay que renovarlas.
-- Publica tus proyectos en GitHub.
+| Semanas | Qué hacer |
+|---|---|
+| 1 | Leer la guía oficial del examen y ver qué temas evalúa |
+| 2 a 5 | Estudiar por temas y practicar en un laboratorio |
+| 6 | Aplicarlo en un proyecto pequeño |
+| 7 | Exámenes de práctica y repasar fallos |
+| 8 | Reservar y rendir |
+
+Los exámenes avanzados suelen necesitar más tiempo y experiencia.

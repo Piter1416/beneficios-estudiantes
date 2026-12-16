@@ -4,11 +4,20 @@ Guía para estudiantes universitarios (pensada desde la UPC, Perú): qué puedes
 
 > **Aviso:** información recopilada en diciembre de 2026, en parte de sitios de terceros y en parte sin verificar. Las condiciones cambian. Confirma cada beneficio en su página oficial. Esta guía no es oficial de la UPC ni de las empresas mencionadas.
 
+## 🧭 ¿Eres nuevo? Empieza aquí
+
+1. Activa tus beneficios (esta página).
+2. Aprende la base con las [rutas gratuitas](RUTAS.md).
+3. Construye un [proyecto](PROYECTOS.md) y súbelo a GitHub.
+4. Cuando tengas práctica, elige una [certificación](CERTIFICACIONES.md).
+5. Prepara tus [prácticas profesionales](CARRERA.md).
+
 ## 📚 Guías
 
 | Guía | Qué encuentras |
 |---|---|
 | Esta página | Beneficios y herramientas para estudiantes |
+| [PROYECTOS.md](PROYECTOS.md) | Proyectos realistas por nivel |
 | [RUTAS.md](RUTAS.md) | Rutas gratuitas por especialidad |
 | [CERTIFICACIONES.md](CERTIFICACIONES.md) | Certificaciones por área y nivel |
 | [CARRERA.md](CARRERA.md) | Portafolio, prácticas, inglés, comunidades y becas |
